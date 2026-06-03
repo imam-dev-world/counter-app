@@ -1,18 +1,25 @@
-# React + Vite
+# React Counter App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a simple Counter Application built while learning React.js. The main goal of this project is to understand some of React's fundamental concepts, particularly **State Management** and **Hooks**.
 
-Currently, two official plugins are available:
+Through this project, I explored how React components can manage and update data dynamically using the `useState` hook. The application allows users to increment, decrement, and reset a counter value, demonstrating how state changes trigger automatic UI updates in React.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Concepts Practiced
 
-## React Compiler
+* React Functional Components
+* State Management with `useState`
+* Event Handling
+* Component Re-rendering
+* Updating UI Based on State Changes
+* Basic React Project Structure
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+### Features
 
-Note: This will impact Vite dev & build performances.
+* Increase counter value
+* Decrease counter value
+* Reset counter to its initial value
+* Real-time UI updates based on state changes
 
-## Expanding the ESLint configuration
+### Learning Outcome
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Building this project helped me gain a practical understanding of how React manages state and how hooks simplify component logic. It served as a hands-on introduction to React's core concepts and laid the foundation for building more interactive and dynamic applications in the future.
